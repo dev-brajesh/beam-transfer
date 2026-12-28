@@ -5,7 +5,7 @@
 export const APP_NAME = "Beam";
 export const TAGLINE = "Send files anywhere.";
 /** Replace this with your own support address before launch. */
-export const SUPPORT_EMAIL = "bdeveloper2026+beamtransfer.com";
+export const SUPPORT_EMAIL = "bdeveloper2026@gmail.com";
 
 export const KB = 1024;
 export const MB = 1024 ** 2;
